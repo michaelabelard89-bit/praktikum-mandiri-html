@@ -289,3 +289,88 @@ footer {
 
 }
 
+.about-box p, 
+.about-box li, 
+.about-box strong {
+    color: #1e3a8a !important; 
+}
+
+
+.about-box i {
+    color: #2563eb;
+    margin-right: 10px;
+}
+/* --- PERBAIKAN FORM (BIAR GAK PANJANG BANGET) --- */
+.contact-box {
+    max-width: 500px; /* Membatasi lebar kotak kontak */
+    margin: 30px auto; /* Menaruh kotak tepat di tengah halaman */
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form textarea {
+    width: 100%; /* Mengikuti lebar container yang sudah dibatasi */
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* Penting agar padding tidak merusak lebar */
+}
+
+/* --- PERBAIKAN BIODATA (FIX TULISAN PUTIH) --- */
+.about-box {
+    max-width: 700px; /* Rampingkan juga kotak biodata */
+    margin: 20px auto;
+    color: #1e3a8a !important; /* Paksa warna tulisan jadi biru tua gelap */
+}
+
+.about-box p, 
+.about-box h2, 
+.about-box li, 
+.about-box strong {
+    color: #1e3a8a !important; /* Pastikan semua teks di dalam box terlihat jelas */
+    opacity: 1 !important;
+}
+
+/* Memperjelas Link di dalam Box */
+.about-box a {
+    color: #2563eb !important;
+    font-weight: bold;
+}
+/* Styling Tombol Kirim yang Lebih Mewah */
+form button {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a); /* Gradasi Biru */
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease; /* Biar animasinya halus */
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    margin-top: 20px;
+}
+
+/* Efek saat Kursor di Atas Tombol */
+form button:hover {
+    transform: translateY(-3px); /* Tombol naik sedikit */
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.5);
+    filter: brightness(1.2); /* Efek agak menyala */
+}
+
+/* Efek saat Tombol Diklik */
+form button:active {
+    transform: translateY(1px); /* Efek membal saat ditekan */
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.3);
+}
