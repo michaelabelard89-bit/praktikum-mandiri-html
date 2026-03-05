@@ -2,58 +2,62 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>NaikKelasYuk - Website Beasiswa Terpusat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - NaikKelasYuk</title>
+    
+    <script>
+        if (!sessionStorage.getItem('isLoggedIn')) {
+            window.location.href = "login.html";
+        }
+    </script>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
-<header>
-    <h1>NaikKelasYuk</h1>
+    <header>
+        <h1>NaikKelasYuk</h1>
+    </header>
 
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About</a> |
-        <a href="portfolio.html">Portofolio</a> |
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
         <a href="contact.html">Contact</a>
+        <a href="#" onclick="sessionStorage.clear(); window.location.reload();" style="color: #dc2626;">Logout</a>
     </nav>
-</header>
 
-<div class="about-container">
+    <div class="about-container">
+        
+        <div class="about-intro">
+            <h2>Apa itu NaikKelasYuk?</h2>
+            <p>NaikKelasYuk adalah website beasiswa terpusat yang menyediakan berbagai informasi tentang beasiswa dari dalam dan luar negeri dalam satu tempat. Mahasiswa dapat mencari, melihat deadline, dan membaca detail persyaratan dengan lebih mudah dan cepat.</p>
+        </div>
 
-    <div class="about-box center-text">
-        <h2>Apa itu NaikKelasYuk?</h2>
-        <p>
-            NaikKelasYuk adalah website beasiswa terpusat yang menyediakan berbagai informasi tentang beasiswa 
-            dari dalam dan luar negeri dalam satu tempat.
-            Mahasiswa dapat mencari, melihat deadline, dan membaca detail persyaratan 
-            dengan lebih mudah dan cepat.
-        </p>
-    </div>
-
-    <div class="about-box">
-        <h2>Beasiswa Terbaru</h2>
+        <h2 style="margin-left: 0; text-align: center; margin-bottom: 30px;">Beasiswa Terbaru</h2>
 
         <div class="about-box">
-            <h3>Beasiswa Prestasi Nasional</h3>
-            <p>Kategori: Prestasi Akademik</p>
-            <p>Deadline: 30 Maret 2026</p>
-            <a href="#">Lihat Detail</a>
+            <h3><i class="fas fa-graduation-cap"></i> Beasiswa Prestasi Nasional</h3>
+            <p><strong>Kategori:</strong> Prestasi Akademik</p>
+            <p><strong>Deadline:</strong> 30 Maret 2026</p>
+            <hr>
+            <a href="#" class="detail-link">Lihat Detail →</a>
         </div>
 
         <div class="about-box">
-            <h3>Beasiswa Kurang Mampu</h3>
-            <p>Kategori: Bantuan Pendidikan</p>
-            <p>Deadline: 15 April 2026</p>
-            <a href="#">Lihat Detail</a>
+            <h3><i class="fas fa-hand-holding-heart"></i> Beasiswa Kurang Mampu</h3>
+            <p><strong>Kategori:</strong> Bantuan Pendidikan</p>
+            <p><strong>Deadline:</strong> 15 April 2026</p>
+            <hr>
+            <a href="#" class="detail-link">Lihat Detail →</a>
         </div>
 
     </div>
 
-</div>
-
-<footer class="about-box center-text">
-    <p>&copy; 2026 NaikKelasYuk | Platform Beasiswa Terpusat</p>
-</footer>
+    <footer>
+        <p style="margin: 0;">&copy; 2026 NaikKelasYuk | Website Beasiswa Terpercaya</p>
+    </footer>
 
 </body>
 </html>
